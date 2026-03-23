@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Camino a la Iglesia Madrid</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">✝</span>
+          <span>Camino a la Iglesia Madrid</span>
+        </div>
+        <a class="nav-cta" href="#registro">Publicar trayecto</a>
+      </nav>
+
+      <section class="hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">Comunidad cristiana · movilidad solidaria</p>
+          <h1>Comparte coche para ir a la iglesia en Madrid.</h1>
+          <p class="lead">
+            Una web pensada para que miembros de distintas iglesias puedan ofrecer plazas en su coche o
+            encontrar un trayecto seguro, sencillo y cercano para asistir al culto, grupos de jóvenes o
+            reuniones especiales.
+          </p>
+          <div class="hero-actions">
+            <a href="#registro" class="button primary">Ofrecer coche</a>
+            <a href="#busqueda" class="button secondary">Buscar coche</a>
+          </div>
+          <ul class="highlights">
+            <li>✅ Rutas por barrios y municipios de Madrid</li>
+            <li>✅ Confirmación rápida por WhatsApp o teléfono</li>
+            <li>✅ Espacios para familias, jóvenes y personas mayores</li>
+          </ul>
+        </div>
+        <div class="hero-card">
+          <h2>Próximo servicio destacado</h2>
+          <div class="service-item">
+            <span>Domingo · 10:30</span>
+            <strong>Zona Centro → Iglesia en Chamberí</strong>
+          </div>
+          <div class="service-item">
+            <span>Domingo · 11:00</span>
+            <strong>Alcorcón → Iglesia en Moncloa</strong>
+          </div>
+          <div class="service-item">
+            <span>Miércoles · 19:30</span>
+            <strong>Getafe → Estudio bíblico en Usera</strong>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section grid-two" id="busqueda">
+        <div>
+          <p class="section-tag">Encuentra un trayecto</p>
+          <h2>Busca coche según tu zona y tu iglesia.</h2>
+          <p class="section-copy">
+            Filtra por origen, destino, día y tipo de necesidad. La plataforma muestra opciones disponibles
+            y destaca si el conductor acepta niños, personas mayores o paradas intermedias.
+          </p>
+          <form class="search-card">
+            <label>
+              Barrio o municipio
+              <input type="text" placeholder="Ej. Leganés" />
+            </label>
+            <label>
+              Iglesia o zona de destino
+              <input type="text" placeholder="Ej. Chamberí" />
+            </label>
+            <label>
+              Día del encuentro
+              <select>
+                <option>Domingo</option>
+                <option>Miércoles</option>
+                <option>Viernes</option>
+                <option>Evento especial</option>
+              </select>
+            </label>
+            <button type="button" class="button primary full">Ver trayectos disponibles</button>
+          </form>
+        </div>
+
+        <div class="rides-panel">
+          <article class="ride-card">
+            <div>
+              <p class="ride-route">Móstoles → Carabanchel</p>
+              <h3>María y familia</h3>
+            </div>
+            <span class="badge">3 plazas</span>
+            <ul>
+              <li>Salida: Domingo 09:25</li>
+              <li>Acepta sillita infantil</li>
+              <li>Contacto por WhatsApp</li>
+            </ul>
+          </article>
+          <article class="ride-card">
+            <div>
+              <p class="ride-route">San Sebastián de los Reyes → Chamartín</p>
+              <h3>Josué</h3>
+            </div>
+            <span class="badge">1 plaza</span>
+            <ul>
+              <li>Salida: Domingo 10:05</li>
+              <li>Posible parada en Plaza Castilla</li>
+              <li>Ideal para jóvenes</li>
+            </ul>
+          </article>
+          <article class="ride-card accent">
+            <div>
+              <p class="ride-route">¿No encuentras coche?</p>
+              <h3>Activa una solicitud</h3>
+            </div>
+            <p>
+              Publica tu necesidad y avisa a conductores cercanos para que la iglesia pueda organizar apoyo.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section benefits">
+        <p class="section-tag">Cómo funciona</p>
+        <h2>Una experiencia simple para toda la comunidad.</h2>
+        <div class="benefit-grid">
+          <article>
+            <span>1</span>
+            <h3>Publica tu ruta</h3>
+            <p>Indica desde dónde sales, a qué iglesia vas y cuántas plazas tienes disponibles.</p>
+          </article>
+          <article>
+            <span>2</span>
+            <h3>Recibe solicitudes</h3>
+            <p>Las personas interesadas pueden solicitar plaza y coordinar el punto de encuentro.</p>
+          </article>
+          <article>
+            <span>3</span>
+            <h3>Conecta y llega acompañado</h3>
+            <p>Favorece la puntualidad, el compañerismo y el cuidado entre miembros de la iglesia.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section registration" id="registro">
+        <div>
+          <p class="section-tag">Publica o solicita</p>
+          <h2>Formulario comunitario</h2>
+          <p class="section-copy">
+            Este ejemplo muestra cómo se podría registrar un trayecto o una necesidad. El formulario no envía
+            datos a un servidor, pero sirve como base visual para una futura versión funcional.
+          </p>
+        </div>
+
+        <form class="community-form" id="ride-form">
+          <div class="toggle-group" aria-label="Tipo de publicación">
+            <button type="button" class="toggle active" data-mode="offer">Ofrezco coche</button>
+            <button type="button" class="toggle" data-mode="need">Busco coche</button>
+          </div>
+
+          <div class="form-grid">
+            <label>
+              Nombre
+              <input type="text" name="name" placeholder="Tu nombre" required />
+            </label>
+            <label>
+              Contacto
+              <input type="text" name="contact" placeholder="WhatsApp o teléfono" required />
+            </label>
+            <label>
+              Salida desde
+              <input type="text" name="origin" placeholder="Ej. Vallecas" required />
+            </label>
+            <label>
+              Destino
+              <input type="text" name="destination" placeholder="Ej. Iglesia en Salamanca" required />
+            </label>
+            <label>
+              Día y hora
+              <input type="text" name="schedule" placeholder="Domingo 10:00" required />
+            </label>
+            <label>
+              Plazas / necesidad
+              <input type="text" name="seats" placeholder="Ej. 2 plazas" required />
+            </label>
+          </div>
+
+          <label>
+            Detalles adicionales
+            <textarea
+              name="details"
+              rows="4"
+              placeholder="Ej. Puedo recoger a una persona mayor o necesito una parada cerca del metro"
+            ></textarea>
+          </label>
+
+          <button type="submit" class="button primary full">Guardar publicación de ejemplo</button>
+          <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Diseñado para una comunidad de movilidad solidaria entre iglesias de Madrid.</p>
+      <p>Próximo paso recomendado: conectar este diseño a una base de datos y autenticación básica.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

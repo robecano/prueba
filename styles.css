@@ -1,0 +1,330 @@
+:root {
+  --bg: #f4f7fb;
+  --surface: #ffffff;
+  --surface-alt: #eef4ff;
+  --text: #17324d;
+  --muted: #60758a;
+  --primary: #2257d8;
+  --primary-dark: #163c99;
+  --accent: #e8f0ff;
+  --border: rgba(23, 50, 77, 0.12);
+  --shadow: 0 20px 50px rgba(34, 87, 216, 0.12);
+  --radius: 24px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(180deg, #f7f9fc 0%, #edf3ff 100%);
+  color: var(--text);
+}
+
+.hero {
+  padding: 24px clamp(20px, 5vw, 64px) 72px;
+  background:
+    radial-gradient(circle at top left, rgba(34, 87, 216, 0.16), transparent 28%),
+    radial-gradient(circle at top right, rgba(39, 174, 96, 0.14), transparent 22%);
+}
+
+.topbar,
+.hero-content,
+.section,
+.footer {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 56px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+}
+
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: var(--primary);
+  color: white;
+}
+
+.hero-content,
+.grid-two {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  align-items: center;
+}
+
+.hero-copy h1,
+.section h2 {
+  margin: 0;
+  line-height: 1.1;
+}
+
+.hero-copy h1 {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  max-width: 11ch;
+}
+
+.eyebrow,
+.section-tag {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.lead,
+.section-copy,
+.search-card label,
+.community-form label,
+.ride-card ul,
+.ride-card p,
+.footer,
+.service-item span {
+  color: var(--muted);
+}
+
+.lead,
+.section-copy {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.hero-actions,
+.toggle-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.button,
+.toggle,
+.nav-cta {
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 22px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.button:hover,
+.toggle:hover,
+.nav-cta:hover {
+  transform: translateY(-1px);
+}
+
+.primary,
+.nav-cta,
+.toggle.active {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 14px 30px rgba(34, 87, 216, 0.25);
+}
+
+.secondary,
+.toggle {
+  background: white;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.highlights {
+  list-style: none;
+  padding: 0;
+  margin: 28px 0 0;
+  display: grid;
+  gap: 10px;
+}
+
+.hero-card,
+.search-card,
+.ride-card,
+.community-form,
+.benefit-grid article {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+}
+
+.hero-card {
+  padding: 28px;
+}
+
+.service-item {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.service-item:last-child {
+  border-bottom: 0;
+}
+
+.section {
+  padding: 36px 20px 72px;
+}
+
+.search-card,
+.community-form {
+  padding: 24px;
+}
+
+.search-card,
+.community-form,
+.form-grid,
+.rides-panel,
+.benefit-grid {
+  display: grid;
+  gap: 18px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  margin-top: 8px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  padding: 14px 16px;
+  font: inherit;
+  background: white;
+  color: var(--text);
+}
+
+.full {
+  width: 100%;
+}
+
+.ride-card {
+  padding: 22px;
+}
+
+.ride-card h3,
+.benefit-grid h3 {
+  margin: 6px 0 10px;
+}
+
+.ride-route {
+  margin: 0;
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.badge {
+  display: inline-block;
+  margin: 8px 0 12px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+
+.accent {
+  background: linear-gradient(135deg, #2257d8, #2f80ed);
+  color: white;
+}
+
+.accent p,
+.accent .ride-route {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.benefits {
+  text-align: center;
+}
+
+.benefit-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 28px;
+}
+
+.benefit-grid article {
+  padding: 24px;
+}
+
+.benefit-grid span {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--accent);
+  color: var(--primary);
+  font-weight: 800;
+}
+
+.registration {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.form-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.form-feedback {
+  min-height: 24px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.footer {
+  padding: 0 20px 48px;
+  text-align: center;
+}
+
+@media (max-width: 920px) {
+  .hero-content,
+  .grid-two,
+  .registration,
+  .benefit-grid,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy h1 {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero {
+    padding-top: 20px;
+  }
+
+  .button,
+  .nav-cta,
+  .toggle {
+    width: 100%;
+    text-align: center;
+  }
+}
